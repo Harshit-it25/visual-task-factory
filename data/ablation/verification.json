@@ -1,0 +1,17 @@
+{
+  "total": 60,
+  "accepted": 60,
+  "agreement": 1.0,
+  "by_family": {
+    "bar": 1.0,
+    "line": 1.0
+  },
+  "by_difficulty": {
+    "stress": 1.0
+  },
+  "max_value_error": {
+    "bar": 0.613,
+    "line": 1.647
+  },
+  "rejected_ids": []
+}

@@ -1,0 +1,25 @@
+{
+  "total": 1020,
+  "accepted": 1020,
+  "agreement": 1.0,
+  "by_family": {
+    "bar": 1.0,
+    "line": 1.0,
+    "pie": 1.0,
+    "stacked": 1.0
+  },
+  "by_difficulty": {
+    "easy": 1.0,
+    "expert": 1.0,
+    "hard": 1.0,
+    "medium": 1.0,
+    "stress": 1.0
+  },
+  "max_value_error": {
+    "bar": 2.061,
+    "line": 3.241,
+    "pie": 0.52,
+    "stacked": 1.169
+  },
+  "rejected_ids": []
+}

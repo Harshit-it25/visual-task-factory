@@ -1,0 +1,95 @@
+{
+  "total": 100,
+  "caught": 99,
+  "caught_pct": 99.0,
+  "answer_changing": {
+    "n": 51,
+    "caught": 51,
+    "caught_pct": 100.0
+  },
+  "answer_invariant": {
+    "n": 49,
+    "caught": 48,
+    "caught_pct": 98.0
+  },
+  "by_type": {
+    "change_answer": {
+      "all": {
+        "n": 34,
+        "caught": 34,
+        "caught_pct": 100.0
+      },
+      "answer_changing": {
+        "n": 34,
+        "caught": 34,
+        "caught_pct": 100.0
+      },
+      "answer_invariant": {
+        "n": 0,
+        "caught": 0,
+        "caught_pct": null
+      }
+    },
+    "shift_calibration": {
+      "all": {
+        "n": 30,
+        "caught": 30,
+        "caught_pct": 100.0
+      },
+      "answer_changing": {
+        "n": 9,
+        "caught": 9,
+        "caught_pct": 100.0
+      },
+      "answer_invariant": {
+        "n": 21,
+        "caught": 21,
+        "caught_pct": 100.0
+      }
+    },
+    "shift_value": {
+      "all": {
+        "n": 24,
+        "caught": 24,
+        "caught_pct": 100.0
+      },
+      "answer_changing": {
+        "n": 4,
+        "caught": 4,
+        "caught_pct": 100.0
+      },
+      "answer_invariant": {
+        "n": 20,
+        "caught": 20,
+        "caught_pct": 100.0
+      }
+    },
+    "swap_pie": {
+      "all": {
+        "n": 12,
+        "caught": 11,
+        "caught_pct": 91.7
+      },
+      "answer_changing": {
+        "n": 4,
+        "caught": 4,
+        "caught_pct": 100.0
+      },
+      "answer_invariant": {
+        "n": 8,
+        "caught": 7,
+        "caught_pct": 87.5
+      }
+    }
+  },
+  "missed_cases": [
+    {
+      "id": "pie-hard-argmax-0004",
+      "family": "pie",
+      "qtype": "argmax",
+      "mutation_type": "swap_pie",
+      "answer_changed": false,
+      "caught": false
+    }
+  ]
+}

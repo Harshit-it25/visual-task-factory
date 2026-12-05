@@ -1,0 +1,422 @@
+[
+ {
+  "id": "bar-stress-mean3-0001",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 115.8,
+  "max_err": 0.591
+ },
+ {
+  "id": "line-stress-net_change-0001",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": -125.32,
+  "max_err": 1.086
+ },
+ {
+  "id": "bar-stress-mean3-0005",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 71.38,
+  "max_err": 0.587
+ },
+ {
+  "id": "bar-stress-argmax-0005",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Kolkata",
+  "max_err": 0.512
+ },
+ {
+  "id": "bar-stress-value-0009",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 86.68,
+  "max_err": 0.581
+ },
+ {
+  "id": "line-stress-argmax-0005",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Q3 '23",
+  "max_err": 1.027
+ },
+ {
+  "id": "line-stress-argmax-0002",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "2009",
+  "max_err": 0.691
+ },
+ {
+  "id": "bar-stress-mean3-0003",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 205.06,
+  "max_err": 0.487
+ },
+ {
+  "id": "bar-stress-diff-0002",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 121.07,
+  "max_err": 0.582
+ },
+ {
+  "id": "line-stress-argmax-0001",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Q2 '22",
+  "max_err": 1.409
+ },
+ {
+  "id": "bar-stress-diff-0009",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 106.12,
+  "max_err": 0.554
+ },
+ {
+  "id": "line-stress-value-0002",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 196.23,
+  "max_err": 0.815
+ },
+ {
+  "id": "bar-stress-value-0003",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 174.27,
+  "max_err": 0.529
+ },
+ {
+  "id": "line-stress-argmax-0004",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Nov",
+  "max_err": 0.697
+ },
+ {
+  "id": "bar-stress-argmin-0005",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Design",
+  "max_err": 0.594
+ },
+ {
+  "id": "bar-stress-diff-0000",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 118.71,
+  "max_err": 0.513
+ },
+ {
+  "id": "line-stress-max_increase-0009",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "2012",
+  "max_err": 0.977
+ },
+ {
+  "id": "bar-stress-argmin-0000",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Oranges",
+  "max_err": 0.548
+ },
+ {
+  "id": "line-stress-value-0007",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 50.11,
+  "max_err": 0.998
+ },
+ {
+  "id": "bar-stress-value-0008",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 288.87,
+  "max_err": 0.611
+ },
+ {
+  "id": "line-stress-argmax-0008",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Oct",
+  "max_err": 1.167
+ },
+ {
+  "id": "line-stress-value-0005",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 189.75,
+  "max_err": 0.736
+ },
+ {
+  "id": "bar-stress-argmin-0006",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Nagpur",
+  "max_err": 0.605
+ },
+ {
+  "id": "bar-stress-diff-0003",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 132.43,
+  "max_err": 0.358
+ },
+ {
+  "id": "line-stress-max_increase-0006",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Apr",
+  "max_err": 1.647
+ },
+ {
+  "id": "bar-stress-argmax-0009",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Melons",
+  "max_err": 0.585
+ },
+ {
+  "id": "bar-stress-diff-0006",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 195.45,
+  "max_err": 0.606
+ },
+ {
+  "id": "line-stress-argmax-0000",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Jan",
+  "max_err": 1.039
+ },
+ {
+  "id": "line-stress-argmax-0011",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Q4 '20",
+  "max_err": 0.995
+ },
+ {
+  "id": "line-stress-value-0011",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 192.79,
+  "max_err": 0.934
+ },
+ {
+  "id": "line-stress-net_change-0010",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": -138.74,
+  "max_err": 0.915
+ },
+ {
+  "id": "bar-stress-mean3-0007",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 215.26,
+  "max_err": 0.448
+ },
+ {
+  "id": "bar-stress-diff-0004",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 243.82,
+  "max_err": 0.57
+ },
+ {
+  "id": "bar-stress-value-0002",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 334.89,
+  "max_err": 0.531
+ },
+ {
+  "id": "line-stress-argmax-0010",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Q1 '21",
+  "max_err": 0.694
+ },
+ {
+  "id": "line-stress-net_change-0002",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 202.52,
+  "max_err": 1.093
+ },
+ {
+  "id": "bar-stress-mean3-0008",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 185.73,
+  "max_err": 0.542
+ },
+ {
+  "id": "line-stress-argmax-0006",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Dec",
+  "max_err": 1.193
+ },
+ {
+  "id": "line-stress-net_change-0007",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": -44.52,
+  "max_err": 1.112
+ },
+ {
+  "id": "bar-stress-argmax-0007",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Pune",
+  "max_err": 0.551
+ },
+ {
+  "id": "bar-stress-argmax-0001",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "HR",
+  "max_err": 0.577
+ },
+ {
+  "id": "bar-stress-argmax-0011",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Chennai",
+  "max_err": 0.488
+ },
+ {
+  "id": "line-stress-net_change-0004",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": -66.64,
+  "max_err": 1.096
+ },
+ {
+  "id": "bar-stress-argmax-0000",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Cobalt",
+  "max_err": 0.601
+ },
+ {
+  "id": "line-stress-argmax-0003",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Oct",
+  "max_err": 0.734
+ },
+ {
+  "id": "bar-stress-mean3-0004",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 218.34,
+  "max_err": 0.427
+ },
+ {
+  "id": "line-stress-value-0004",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 180.76,
+  "max_err": 0.828
+ },
+ {
+  "id": "bar-stress-argmin-0009",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Delhi",
+  "max_err": 0.412
+ },
+ {
+  "id": "bar-stress-argmin-0003",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Oranges",
+  "max_err": 0.532
+ },
+ {
+  "id": "bar-stress-diff-0010",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 122.87,
+  "max_err": 0.608
+ },
+ {
+  "id": "bar-stress-argmin-0008",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Helix",
+  "max_err": 0.561
+ },
+ {
+  "id": "line-stress-max_increase-0002",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Q2 '19",
+  "max_err": 0.598
+ },
+ {
+  "id": "line-stress-value-0000",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 231.52,
+  "max_err": 0.816
+ },
+ {
+  "id": "bar-stress-argmax-0004",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Helix",
+  "max_err": 0.559
+ },
+ {
+  "id": "line-stress-value-0006",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 231.59,
+  "max_err": 0.563
+ },
+ {
+  "id": "line-stress-max_increase-0008",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Q2 '22",
+  "max_err": 0.88
+ },
+ {
+  "id": "bar-stress-argmin-0002",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": "Support",
+  "max_err": 0.513
+ },
+ {
+  "id": "bar-stress-mean3-0011",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 187.42,
+  "max_err": 0.572
+ },
+ {
+  "id": "line-stress-value-0010",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 289.47,
+  "max_err": 1.336
+ },
+ {
+  "id": "bar-stress-value-0010",
+  "ok": true,
+  "reason": "",
+  "recovered_answer": 315.66,
+  "max_err": 0.613
+ }
+]
